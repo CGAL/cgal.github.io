@@ -1,0 +1,24 @@
+var NAVTREEINDEX2 =
+{
+"usage.html#usage_configuring_advanced_cmake":[0,0,4,2],
+"usage.html#usage_configuring_cmake_gui":[0,0,4,0],
+"usage.html#usage_configuring_external":[0,0,4,1],
+"usage.html#usage_introduction":[0,0,0],
+"windows.html":[0,1],
+"windows.html#install-from-source":[0,1,1],
+"windows.html#sec-installing-with-vcpkg":[0,1,0],
+"windows.html#sec-win-demo":[0,1,2],
+"windows.html#ssec-vcpk-install-cgal":[0,1,0,1],
+"windows.html#ssec-vcpk-install-vcpk":[0,1,0,0],
+"windows.html#ssec-vcpkg-compile-example":[0,1,0,2],
+"windows.html#ssect-installer-additional-dependencies":[0,1,1,2,0],
+"windows.html#ssect-installer-boost":[0,1,1,1],
+"windows.html#ssect-installer-compile-example":[0,1,1,2],
+"windows.html#ssect-installer-gmp-mpfr":[0,1,1,0],
+"windows.html#sssec-vcpkg-configuration-example":[0,1,0,2,0],
+"windows.html#sssect-installer-compilation":[0,1,1,2,1],
+"windows.html#sssect-vcpkg-additional-dependencies":[0,1,0,2,1],
+"windows.html#sssect-vcpkg-compilation":[0,1,0,2,2],
+"windows.html#subsect-installer-my-code":[0,1,1,3],
+"windows.html#subsect-vpckg-my-code":[0,1,0,3]
+};
